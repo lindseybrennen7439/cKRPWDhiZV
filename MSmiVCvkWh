@@ -1,0 +1,8 @@
+```python
+import random
+
+tasks = ['Read a book', 'Go for a walk', 'Cook a new recipe', 'Exercise', 'Watch a movie', 'Practice a hobby']
+
+random_task = random.choice(tasks)
+print(random_task)
+```
